@@ -114,7 +114,7 @@ ${allergies.length > 0 ? "- SANGAT PENTING: Berikan perhatian ekstra pada alerge
           Authorization: `Bearer ${apiKey}`,
         },
         body: JSON.stringify({
-          model: "gemini-2.0-flash",
+          model: "gemini-2.5-flash",
           temperature: 0.2,
           messages: [
             {
